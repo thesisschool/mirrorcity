@@ -1,0 +1,32 @@
+Mirrorcity 2049 Worldstage
+Copyright (c) 2026 Thesis School. All rights reserved.
+
+This repository holds a 3D scan of the Mirrorcity 2049 Worldstage, a cardboard
+city built by the children of Thesis Camp 2026, together with the web page
+that displays it. This covers the 3D model files (.glb and .usdz), the
+textures inside them, the page, and any images or text in this repository
+(together, "the Work").
+
+What you may do
+  - View the Work in a web browser or in augmented reality, through the
+    pages where Thesis School has published it.
+  - Share a link to those pages.
+
+What you may not do without written permission from Thesis School
+  - Copy, download for redistribution, re-host or mirror the Work.
+  - Modify, remix, or build new works from it.
+  - Use it, in whole or in part, for any commercial purpose.
+  - Use it to train, fine-tune or evaluate machine-learning models.
+  - Remove or alter this notice.
+
+No licence or other right is granted by implication. Hosting this
+repository publicly does not place the Work in the public domain.
+
+Third-party software
+  The viewer page loads Google's <model-viewer> library from a public
+  content delivery network. That library is not part of this repository
+  and remains under its own licence.
+
+The Work is provided "as is", without warranty of any kind.
+
+Permissions and questions: hello@thesis.school
